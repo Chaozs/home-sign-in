@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+  background: #0f1013;
+  color: #e9eaf0;
+  font: 17px/1.6 system-ui, "Segoe UI", Roboto, sans-serif;
+}
+main {
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 4rem;
+}
+h1 { margin: 0 0 .5rem; font-size: 2rem; line-height: 1.2; }
+h2 { margin: 2rem 0 .25rem; font-size: 1.15rem; }
+p { margin: .5rem 0 0; }
+ul { margin: .5rem 0 0; padding-left: 1.25rem; }
+a { color: #a8c7fa; }
+a:focus-visible { outline: 2px solid #a8c7fa; outline-offset: 3px; }
+.quiet { color: #a9acb8; }
+.links { margin-top: 2.5rem; }
